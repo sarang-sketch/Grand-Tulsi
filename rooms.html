@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore our comfortable rooms at Hotel Grand Tulsi - Executive Rooms, Royal Deluxe, and Luxury Suites with modern amenities in Nanded.">
+    <title>Our Rooms - Hotel Grand Tulsi | Nanded Accommodation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Merriweather:wght@300;400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .room-detail-card {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 80px;
+            background: var(--bg-white);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .main-image {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 15px;
+        }
+
+        .main-image img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+
+        .thumbnail-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .thumbnail-grid img {
+            width: 100%;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .thumbnail-grid img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .room-detail-info h2 {
+            color: var(--text-dark);
+            margin-bottom: 15px;
+        }
+
+        .room-description {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .room-specs {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: var(--bg-light);
+            border-radius: 10px;
+        }
+
+        .spec-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: var(--font-heading);
+            font-weight: 500;
+        }
+
+        .spec-item i {
+            color: var(--primary-color);
+            font-size: 1.2rem;
+        }
+
+        .room-amenities {
+            margin-bottom: 30px;
+        }
+
+        .room-amenities h4 {
+            color: var(--text-dark);
+            margin-bottom: 15px;
+        }
+
+        .amenities-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .amenities-list li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .amenities-list i {
+            color: var(--primary-color);
+            font-size: 0.9rem;
+        }
+
+        .room-pricing {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px;
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            border-radius: 15px;
+            color: var(--bg-white);
+        }
+
+        .price-block {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .price-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .price-amount {
+            font-size: 2.5rem;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .price-period {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        .price-actions {
+            display: flex;
+            gap: 15px;
+        }
+
+        .comparison-table-wrapper {
+            overflow-x: auto;
+        }
+
+        .comparison-table {
+            width: 100%;
+            background: var(--bg-white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .comparison-table thead {
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            color: var(--bg-white);
+        }
+
+        .comparison-table th,
+        .comparison-table td {
+            padding: 20px;
+            text-align: left;
+            font-family: var(--font-heading);
+        }
+
+        .comparison-table th {
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .comparison-table tbody tr {
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .comparison-table tbody tr:hover {
+            background: var(--bg-light);
+        }
+
+        .comparison-table td:first-child {
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        .comparison-table td:not(:first-child) {
+            text-align: center;
+            color: var(--text-light);
+        }
+
+        .policies-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .policy-card {
+            text-align: center;
+            padding: 40px 30px;
+            background: var(--bg-light);
+            border-radius: 15px;
+        }
+
+        .policy-card i {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .policy-card h4 {
+            color: var(--text-dark);
+            margin-bottom: 15px;
+        }
+
+        .policy-card p {
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        .policy-note {
+            font-size: 0.9rem;
+            font-style: italic;
+            margin-top: 10px;
+        }
+
+        @media (max-width: 968px) {
+            .room-detail-card {
+                grid-template-columns: 1fr;
+            }
+
+            .room-specs {
+                grid-template-columns: 1fr;
+            }
+
+            .amenities-list {
+                grid-template-columns: 1fr;
+            }
+
+            .room-pricing {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+
+            .price-actions {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .price-actions .btn {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .comparison-table {
+                font-size: 0.9rem;
+            }
+
+            .comparison-table th,
+            .comparison-table td {
+                padding: 15px 10px;
+            }
+
+            .policies-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Hotel Grand Tulsi</h1>
+                    <p class="logo-tagline">Nanded</p>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="rooms.html" class="active">Rooms</a></li>
+                        <li><a href="dining.html">Dining</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <a href="tel:+919112234800" class="phone-link">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 91122 34800</span>
+                    </a>
+                    <a href="index.html#booking" class="btn btn-primary">Book Now</a>
+                    <button class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero"
+        style="background-image: linear-gradient(rgba(26, 95, 95, 0.8), rgba(15, 63, 63, 0.7)), url('images/deluxe_room_luxury_1763650305924.png');">
+        <div class="container">
+            <h1 class="page-title">Our Rooms</h1>
+            <p class="page-subtitle">28 Comfortable Accommodations for Every Traveler</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Rooms</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hotel Room Overview -->
+    <section class="section" style="background-color: var(--bg-light);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Accommodation</span>
+                <h2 class="section-title">28 Well-Appointed Rooms</h2>
+                <p class="section-subtitle">Hotel Grand Tulsi offers a total of 28 comfortable rooms across three categories, ensuring we have the perfect accommodation for every guest. Our rooms are designed with modern amenities and traditional hospitality in mind.</p>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; margin-top: 40px;">
+                <div style="text-align: center; padding: 30px; background: var(--bg-white); border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+                    <div style="font-size: 3rem; color: var(--primary-color); margin-bottom: 15px;">12</div>
+                    <h4 style="color: var(--text-dark); margin-bottom: 10px;">Standard Rooms</h4>
+                    <p style="color: var(--text-light); font-size: 0.9rem;">Perfect for budget-conscious travelers</p>
+                </div>
+                <div style="text-align: center; padding: 30px; background: var(--bg-white); border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+                    <div style="font-size: 3rem; color: var(--primary-color); margin-bottom: 15px;">12</div>
+                    <h4 style="color: var(--text-dark); margin-bottom: 10px;">Deluxe Rooms</h4>
+                    <p style="color: var(--text-light); font-size: 0.9rem;">Most popular choice for families</p>
+                </div>
+                <div style="text-align: center; padding: 30px; background: var(--bg-white); border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+                    <div style="font-size: 3rem; color: var(--primary-color); margin-bottom: 15px;">4</div>
+                    <h4 style="color: var(--text-dark); margin-bottom: 10px;">Executive Suites</h4>
+                    <p style="color: var(--text-light); font-size: 0.9rem;">Luxury accommodation for special occasions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Standard Room -->
+    <section class="section">
+        <div class="container">
+            <div class="room-detail-card">
+                <div class="room-images">
+                    <div class="main-image">
+                        <img src="images/deluxe_room_luxury_1763650305924.png" alt="Standard Room" id="main-img-1">
+                    </div>
+                    <div class="thumbnail-grid">
+                        <img src="images/deluxe_room_luxury_1763650305924.png" alt="Standard Room"
+                            onclick="changeMainImage('main-img-1', this.src)">
+                        <img src="images/bathroom_luxury_modern_1763651314405.png" alt="Standard Room Bathroom"
+                            onclick="changeMainImage('main-img-1', this.src)">
+                        <img src="images/hotel_corridor_hallway_1763651269550.png" alt="Standard Room View"
+                            onclick="changeMainImage('main-img-1', this.src)">
+                    </div>
+                </div>
+                <div class="room-detail-info">
+                    <h2>Standard Room</h2>
+                    <p class="room-description">Our Standard Rooms offer comfortable accommodation with all essential
+                        amenities. Perfect for solo travelers or couples looking for a cozy stay in Nanded.</p>
+
+                    <div class="room-specs">
+                        <div class="spec-item">
+                            <i class="fas fa-ruler-combined"></i>
+                            <span>250 sq. ft.</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-bed"></i>
+                            <span>Double Bed</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-users"></i>
+                            <span>2 Guests</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-wind"></i>
+                            <span>Air Conditioned</span>
+                        </div>
+                    </div>
+
+                    <div class="room-amenities">
+                        <h4>Amenities</h4>
+                        <ul class="amenities-list">
+                            <li><i class="fas fa-check"></i> Free Wi-Fi</li>
+                            <li><i class="fas fa-check"></i> LED TV</li>
+                            <li><i class="fas fa-check"></i> Mini Refrigerator</li>
+                            <li><i class="fas fa-check"></i> Tea/Coffee Maker</li>
+                            <li><i class="fas fa-check"></i> Attached Bathroom</li>
+                            <li><i class="fas fa-check"></i> Hot Water</li>
+                            <li><i class="fas fa-check"></i> Room Service</li>
+                            <li><i class="fas fa-check"></i> Daily Housekeeping</li>
+                        </ul>
+                    </div>
+
+                    <div class="room-pricing">
+                        <div class="price-block">
+                            <span class="price-label">Starting from</span>
+                            <span class="price-amount">₹1,800</span>
+                            <span class="price-period">per night</span>
+                            <div style="margin-top: 10px; font-size: 0.9rem; opacity: 0.9;">
+                                <i class="fas fa-bed"></i> 12 Standard Rooms Available
+                            </div>
+                        </div>
+                        <div class="price-actions">
+                            <a href="index.html#booking" class="btn btn-secondary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Deluxe Room -->
+            <div class="room-detail-card">
+                <div class="room-images">
+                    <div class="main-image">
+                        <img src="images/deluxe_room_luxury_1763650305924.png" alt="Deluxe Room" id="main-img-2">
+                    </div>
+                    <div class="thumbnail-grid">
+                        <img src="images/deluxe_room_luxury_1763650305924.png" alt="Deluxe Room"
+                            onclick="changeMainImage('main-img-2', this.src)">
+                        <img src="images/suite_luxury_living_1763650969977.png" alt="Deluxe Room Living"
+                            onclick="changeMainImage('main-img-2', this.src)">
+                        <img src="images/bathroom_luxury_modern_1763651314405.png" alt="Deluxe Room Bathroom"
+                            onclick="changeMainImage('main-img-2', this.src)">
+                    </div>
+                </div>
+                <div class="room-detail-info">
+                    <h2>Deluxe Room</h2>
+                    <p class="room-description">Spacious and elegantly designed, our Deluxe Rooms provide enhanced
+                        comfort with premium amenities. Ideal for families or guests seeking extra space and luxury.</p>
+
+                    <div class="room-specs">
+                        <div class="spec-item">
+                            <i class="fas fa-ruler-combined"></i>
+                            <span>350 sq. ft.</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-bed"></i>
+                            <span>King Bed</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-users"></i>
+                            <span>3 Guests</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-wind"></i>
+                            <span>Air Conditioned</span>
+                        </div>
+                    </div>
+
+                    <div class="room-amenities">
+                        <h4>Amenities</h4>
+                        <ul class="amenities-list">
+                            <li><i class="fas fa-check"></i> Free Wi-Fi</li>
+                            <li><i class="fas fa-check"></i> 32" LED TV</li>
+                            <li><i class="fas fa-check"></i> Mini Refrigerator</li>
+                            <li><i class="fas fa-check"></i> Tea/Coffee Maker</li>
+                            <li><i class="fas fa-check"></i> Premium Bathroom</li>
+                            <li><i class="fas fa-check"></i> Hot Water 24/7</li>
+                            <li><i class="fas fa-check"></i> Room Service</li>
+                            <li><i class="fas fa-check"></i> Work Desk</li>
+                        </ul>
+                    </div>
+
+                    <div class="room-pricing">
+                        <div class="price-block">
+                            <span class="price-label">Starting from</span>
+                            <span class="price-amount">₹2,500</span>
+                            <span class="price-period">per night</span>
+                            <div style="margin-top: 10px; font-size: 0.9rem; opacity: 0.9;">
+                                <i class="fas fa-bed"></i> 12 Deluxe Rooms Available
+                            </div>
+                        </div>
+                        <div class="price-actions">
+                            <a href="index.html#booking" class="btn btn-secondary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Executive Suite -->
+            <div class="room-detail-card">
+                <div class="room-images">
+                    <div class="main-image">
+                        <img src="images/suite_luxury_living_1763650969977.png" alt="Executive Suite" id="main-img-3">
+                    </div>
+                    <div class="thumbnail-grid">
+                        <img src="images/suite_luxury_living_1763650969977.png" alt="Executive Suite"
+                            onclick="changeMainImage('main-img-3', this.src)">
+                        <img src="images/deluxe_room_luxury_1763650305924.png" alt="Executive Suite Bedroom"
+                            onclick="changeMainImage('main-img-3', this.src)">
+                        <img src="images/bathroom_luxury_modern_1763651314405.png" alt="Executive Suite Bathroom"
+                            onclick="changeMainImage('main-img-3', this.src)">
+                    </div>
+                </div>
+                <div class="room-detail-info">
+                    <h2>Executive Suite</h2>
+                    <p class="room-description">Our premium Executive Suites feature separate living and sleeping areas,
+                        offering the ultimate in comfort and luxury. Perfect for extended stays or special occasions.</p>
+
+                    <div class="room-specs">
+                        <div class="spec-item">
+                            <i class="fas fa-ruler-combined"></i>
+                            <span>550 sq. ft.</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-bed"></i>
+                            <span>King Bed</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-users"></i>
+                            <span>4 Guests</span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-couch"></i>
+                            <span>Living Area</span>
+                        </div>
+                    </div>
+
+                    <div class="room-amenities">
+                        <h4>Amenities</h4>
+                        <ul class="amenities-list">
+                            <li><i class="fas fa-check"></i> Free Wi-Fi</li>
+                            <li><i class="fas fa-check"></i> 43" Smart TV</li>
+                            <li><i class="fas fa-check"></i> Mini Bar</li>
+                            <li><i class="fas fa-check"></i> Premium Tea/Coffee</li>
+                            <li><i class="fas fa-check"></i> Luxury Bathroom</li>
+                            <li><i class="fas fa-check"></i> Jacuzzi (Select Rooms)</li>
+                            <li><i class="fas fa-check"></i> 24/7 Room Service</li>
+                            <li><i class="fas fa-check"></i> Executive Work Desk</li>
+                        </ul>
+                    </div>
+
+                    <div class="room-pricing">
+                        <div class="price-block">
+                            <span class="price-label">Starting from</span>
+                            <span class="price-amount">₹4,500</span>
+                            <span class="price-period">per night</span>
+                            <div style="margin-top: 10px; font-size: 0.9rem; opacity: 0.9;">
+                                <i class="fas fa-bed"></i> 4 Executive Suites Available
+                            </div>
+                        </div>
+                        <div class="price-actions">
+                            <a href="index.html#booking" class="btn btn-secondary">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Room Comparison -->
+    <section class="section" style="background-color: var(--bg-light);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Compare Rooms</span>
+                <h2 class="section-title">Room Comparison</h2>
+                <p class="section-subtitle">Find the perfect room for your needs</p>
+            </div>
+            <div class="comparison-table-wrapper">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Features</th>
+                            <th>Standard</th>
+                            <th>Deluxe</th>
+                            <th>Executive Suite</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Room Size</td>
+                            <td>250 sq. ft.</td>
+                            <td>350 sq. ft.</td>
+                            <td>550 sq. ft.</td>
+                        </tr>
+                        <tr>
+                            <td>Bed Type</td>
+                            <td>Double Bed</td>
+                            <td>King Bed</td>
+                            <td>King Bed</td>
+                        </tr>
+                        <tr>
+                            <td>Max Guests</td>
+                            <td>2</td>
+                            <td>3</td>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <td>TV Size</td>
+                            <td>LED TV</td>
+                            <td>32" LED TV</td>
+                            <td>43" Smart TV</td>
+                        </tr>
+                        <tr>
+                            <td>Living Area</td>
+                            <td><i class="fas fa-times" style="color: #e74c3c;"></i></td>
+                            <td><i class="fas fa-times" style="color: #e74c3c;"></i></td>
+                            <td><i class="fas fa-check" style="color: #27ae60;"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Mini Bar</td>
+                            <td><i class="fas fa-times" style="color: #e74c3c;"></i></td>
+                            <td><i class="fas fa-times" style="color: #e74c3c;"></i></td>
+                            <td><i class="fas fa-check" style="color: #27ae60;"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Price (per night)</td>
+                            <td>₹1,800</td>
+                            <td>₹2,500</td>
+                            <td>₹4,500</td>
+                        </tr>
+                        <tr>
+                            <td>Total Rooms Available</td>
+                            <td>12 Rooms</td>
+                            <td>12 Rooms</td>
+                            <td>4 Suites</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Policies -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Policies</span>
+                <h2 class="section-title">Booking Policies</h2>
+            </div>
+            <div class="policies-grid">
+                <div class="policy-card">
+                    <i class="fas fa-clock"></i>
+                    <h4>Check-in / Check-out</h4>
+                    <p>Check-in: 12:00 PM<br>Check-out: 11:00 AM<br>Early check-in and late check-out available on
+                        request</p>
+                </div>
+                <div class="policy-card">
+                    <i class="fas fa-credit-card"></i>
+                    <h4>Payment</h4>
+                    <p>We accept cash, credit/debit cards, and UPI payments. Advance payment may be required for
+                        bookings.</p>
+                </div>
+                <div class="policy-card">
+                    <i class="fas fa-ban"></i>
+                    <h4>Cancellation</h4>
+                    <p>Free cancellation up to 24 hours before check-in. Cancellation charges apply for late cancellations.
+                    </p>
+                    <p class="policy-note">Terms and conditions apply</p>
+                </div>
+                <div class="policy-card">
+                    <i class="fas fa-child"></i>
+                    <h4>Children Policy</h4>
+                    <p>Children under 5 years stay free. Extra bed charges apply for children above 5 years.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Book Your Stay?</h2>
+                <p>Experience comfort and hospitality at Hotel Grand Tulsi</p>
+                <div class="cta-buttons">
+                    <a href="index.html#booking" class="btn btn-primary btn-lg">Book Now</a>
+                    <a href="contact.html" class="btn btn-secondary btn-lg">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Hotel Grand Tulsi</h3>
+                    <p>Your comfort is our priority. Experience the finest hospitality in Nanded.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/hotelgrandtulsi" target="_blank"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/hotelgrandtulsi" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@hotelgrandtulsi" target="_blank"><i
+                                class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/919112234800" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="dining.html">Dining</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="events.html">Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 19 Tilak Nagar, Anand Nagar<br>Nanded, Maharashtra
+                            431605</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+919112234800">+91 91122 34800</a></li>
+                        <li><i class="fas fa-envelope"></i> <a
+                                href="mailto:info@hotelgrandtulsi.com">info@hotelgrandtulsi.com</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Hours</h4>
+                    <ul>
+                        <li>Check-in: 12:00 PM</li>
+                        <li>Check-out: 11:00 AM</li>
+                        <li>Reception: 24/7</li>
+                        <li>Restaurant: 7:00 AM - 11:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2025</span> Hotel Grand Tulsi. All rights reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> for exceptional hospitality</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/919112234800?text=Hello, I would like to inquire about room availability"
+        class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        function changeMainImage(imgId, src) {
+            document.getElementById(imgId).src = src;
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>

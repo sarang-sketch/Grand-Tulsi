@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Multi-cuisine dining at Hotel Grand Tulsi - Experience delicious Indian and Continental cuisine in Nanded. Restaurant, bar, and room service available.">
+    <title>Dining & Restaurant - Hotel Grand Tulsi | Multi-Cuisine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700&family=Source+Serif+Pro:wght@300;400;500;600&family=Crimson+Text:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Hotel Grand Tulsi</h1>
+                    <p class="logo-tagline">Nanded</p>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="dining.html" class="active">Dining</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <a href="tel:+919112234800" class="phone-link">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 91122 34800</span>
+                    </a>
+                    <a href="index.html#booking" class="btn btn-primary">Book Now</a>
+                    <button class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero"
+        style="background-image: linear-gradient(rgba(26, 95, 95, 0.8), rgba(15, 63, 63, 0.7)), url('images/restaurant_interior_real.png');">
+        <div class="container">
+            <h1 class="page-title">Dining Excellence</h1>
+            <p class="page-subtitle">Savor delicious multi-cuisine delights</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Dining</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurant Overview -->
+    <section class="section">
+        <div class="container">
+            <div class="dining-intro">
+                <div class="dining-text">
+                    <div class="section-header" style="text-align: left; margin-bottom: 30px;">
+                        <span class="section-label">Culinary Experience</span>
+                        <h2 class="section-title">Pure Vegetarian Restaurant</h2>
+                    </div>
+                    <p>Experience a delightful culinary journey at Hotel Grand Tulsi's pure vegetarian restaurant. Our
+                        talented chefs create exceptional vegetarian dishes using fresh, quality ingredients, blending traditional
+                        Indian flavors with continental favorites. Our restaurant is a culinary destination in itself,
+                        serving guests from our 28 rooms as well as walk-in diners.</p>
+
+                    <p>Whether you're starting your day with our sumptuous breakfast buffet, enjoying a business lunch,
+                        or savoring a romantic dinner, our restaurant provides the perfect ambiance for every occasion.
+                        Our experienced kitchen team, led by master chefs, ensures that every dish is prepared to
+                        perfection, maintaining the highest standards of hygiene and taste.
+                    </p>
+
+                    <p>We source our ingredients locally whenever possible, supporting local farmers and ensuring
+                        freshness. Our menu is regularly updated to include seasonal specialties and guest favorites,
+                        making each dining experience unique and memorable.</p>
+
+                    <div class="dining-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Operating Hours</h4>
+                                <p>7:00 AM - 11:00 PM</p>
+                                <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 5px;">Breakfast:
+                                    7-10:30 AM | Lunch: 12-3:30 PM | Dinner: 6-11 PM</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-utensils"></i>
+                            <div>
+                                <h4>Cuisine Types</h4>
+                                <p>Indian, Continental, Chinese</p>
+                                <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 5px;">100% Pure
+                                    Vegetarian cuisine</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Seating Capacity</h4>
+                                <p>60+ Guests</p>
+                                <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 5px;">Private dining
+                                    areas available for special occasions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="dining-image">
+                    <img src="images/restaurant_interior_real.png" alt="Restaurant Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Highlights -->
+    <section class="section" style="background-color: var(--bg-light);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Culinary Delights</span>
+                <h2 class="section-title">Our Specialties</h2>
+                <p class="section-subtitle">Carefully crafted dishes to satisfy every palate</p>
+            </div>
+
+            <div class="menu-categories">
+                <div class="menu-category">
+                    <div class="menu-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h3>Breakfast</h3>
+                    <ul class="menu-items">
+                        <li>Continental Breakfast Buffet</li>
+                        <li>Indian Breakfast Thali</li>
+                        <li>Fresh Fruits & Juices</li>
+                        <li>Poha, Upma, Idli, Dosa</li>
+                        <li>Parathas with Curd</li>
+                        <li>Aloo Paratha & Chole</li>
+                        <li>Toast, Cereals & Milk</li>
+                        <li>Tea & Coffee</li>
+                    </ul>
+                    <p class="timing">7:00 AM - 10:30 AM</p>
+                </div>
+
+                <div class="menu-category">
+                    <div class="menu-icon">
+                        <i class="fas fa-cloud-sun"></i>
+                    </div>
+                    <h3>Lunch</h3>
+                    <ul class="menu-items">
+                        <li>Indian Vegetarian Thali</li>
+                        <li>Dal Varieties</li>
+                        <li>Paneer & Vegetable Curries</li>
+                        <li>Stuffed Parathas & Kulchas</li>
+                        <li>Vegetable Biryanis & Pulaos</li>
+                        <li>Tandoori Vegetables & Paneer</li>
+                        <li>Naan, Roti, Paratha</li>
+                        <li>Salads & Raita</li>
+                    </ul>
+                    <p class="timing">12:00 PM - 3:30 PM</p>
+                </div>
+
+                <div class="menu-category">
+                    <div class="menu-icon">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    <h3>Dinner</h3>
+                    <ul class="menu-items">
+                        <li>À la Carte Menu</li>
+                        <li>Starters & Soups</li>
+                        <li>Tandoori Platters</li>
+                        <li>Indian Main Course</li>
+                        <li>Continental Dishes</li>
+                        <li>Chinese Specialties</li>
+                        <li>Rice & Breads</li>
+                        <li>Desserts</li>
+                    </ul>
+                    <p class="timing">6:00 PM - 11:00 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bar & Lounge -->
+    <section class="section">
+        <div class="container">
+            <div class="bar-section">
+                <div class="bar-image">
+                    <img src="images/bar_lounge_interior.png" alt="Bar & Lounge Interior">
+                </div>
+                <div class="bar-content">
+                    <div class="section-header" style="text-align: left; margin-bottom: 30px;">
+                        <span class="section-label">Beverages</span>
+                        <h2 class="section-title">Bar & Lounge</h2>
+                    </div>
+                    <p>Unwind at our stylish bar with a curated selection of premium beverages. From refreshing
+                        mocktails to fine spirits, our bar caters to all preferences.</p>
+
+                    <div class="bar-features">
+                        <div class="feature-box">
+                            <i class="fas fa-wine-glass-alt"></i>
+                            <span>Premium Spirits</span>
+                        </div>
+                        <div class="feature-box">
+                            <i class="fas fa-cocktail"></i>
+                            <span>Signature Cocktails</span>
+                        </div>
+                        <div class="feature-box">
+                            <i class="fas fa-beer"></i>
+                            <span>Draft & Bottled Beer</span>
+                        </div>
+                        <div class="feature-box">
+                            <i class="fas fa-glass-cheers"></i>
+                            <span>Mocktails & Juices</span>
+                        </div>
+                    </div>
+
+                    <p class="bar-hours"><i class="fas fa-clock"></i> <strong>Bar Hours:</strong> 11:00 AM - 11:00 PM
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Showcase -->
+    <section class="section" style="background-color: var(--bg-light);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Signature Dishes</span>
+                <h2 class="section-title">Featured Delicacies</h2>
+                <p class="section-subtitle">A visual journey through our most popular dishes</p>
+            </div>
+            <div class="dining-image" style="max-width: 900px; margin: 0 auto;">
+                <img src="images/dining_food_showcase.png" alt="Signature Dishes Showcase">
+            </div>
+        </div>
+    </section>
+
+    <!-- Room Service -->
+    <section class="section">
+        <div class="container">
+            <div class="room-service-banner">
+                <div class="rs-icon">
+                    <i class="fas fa-concierge-bell"></i>
+                </div>
+                <div class="rs-content">
+                    <h3>24/7 Room Service</h3>
+                    <p>Enjoy delicious meals in the comfort of your room, any time of day or night. Our room service
+                        menu features a wide selection from our restaurant.</p>
+                </div>
+                <a href="tel:+919112234800" class="btn btn-primary">Order Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dining Features -->
+    <section class="section" style="background-color: var(--bg-light);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Why Dine With Us</span>
+                <h2 class="section-title">Our Dining Features</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-leaf"></i>
+                    <h4>Fresh Ingredients</h4>
+                    <p>We use only the freshest, locally-sourced ingredients to ensure quality and taste</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-user-chef"></i>
+                    <h4>Expert Chefs</h4>
+                    <p>Our experienced chefs bring authentic flavors and culinary expertise to every dish</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-heart"></i>
+                    <h4>Hygienic Preparation</h4>
+                    <p>Strict hygiene standards maintained in kitchen and food handling processes</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-seedling"></i>
+                    <h4>Vegetarian Options</h4>
+                    <p>Extensive vegetarian menu with delicious and creative plant-based options</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-phone-volume"></i>
+                    <h4>Quick Service</h4>
+                    <p>Prompt and courteous service to ensure your dining experience is exceptional</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-utensils"></i>
+                    <h4>Custom Orders</h4>
+                    <p>Special dietary requirements and preferences accommodated upon request</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation CTA -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Reserve Your Table</h2>
+                <p>For table reservations or catering inquiries, contact us today</p>
+                <div class="cta-buttons">
+                    <a href="tel:+919112234800" class="btn btn-secondary btn-lg">
+                        <i class="fas fa-phone"></i> Call to Reserve
+                    </a>
+                    <a href="contact.html" class="btn btn-primary btn-lg">
+                        <i class="fas fa-envelope"></i> Send Inquiry
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Hotel Grand Tulsi</h3>
+                    <p>Your comfort is our priority. Experience the finest hospitality in Nanded.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/hotelgrandtulsi" target="_blank"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/hotelgrandtulsi" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@hotelgrandtulsi" target="_blank"><i
+                                class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/919112234800" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="dining.html">Dining</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="events.html">Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 19 Tilak Nagar, Anand Nagar<br>Nanded, Maharashtra
+                            431605</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+919112234800">+91 91122 34800</a></li>
+                        <li><i class="fas fa-envelope"></i> <a
+                                href="mailto:info@hotelgrandtulsi.com">info@hotelgrandtulsi.com</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Hours</h4>
+                    <ul>
+                        <li>Check-in: 12:00 PM</li>
+                        <li>Check-out: 11:00 AM</li>
+                        <li>Reception: 24/7</li>
+                        <li>Restaurant: 7:00 AM - 11:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Hotel Grand Tulsi. All rights reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> for exceptional hospitality</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/919112234800?text=Hello, I would like to make a dining reservation" class="whatsapp-float"
+        target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,55 @@
+{
+  "tech_stack": ["HTML5", "CSS3", "JavaScript", "Font Awesome", "Google Fonts"],
+  "features": [
+    {
+      "name": "Room Booking System",
+      "description": "Room booking form with date selection, guest count, and room type selection. Displays room prices: Standard (₹1,800), Deluxe (₹2,500), Executive Suite (₹4,500). Shows room availability: 12 Standard, 12 Deluxe, 4 Executive Suites (Total 28 rooms).",
+      "files": ["index.html", "rooms.html", "script.js"]
+    },
+    {
+      "name": "Room Information Display",
+      "description": "Displays detailed room information including room names (Standard Room, Deluxe Room, Executive Suite), prices per night, room specifications, amenities, and availability count for each room type.",
+      "files": ["index.html", "rooms.html"]
+    },
+    {
+      "name": "Navigation System",
+      "description": "Responsive navigation menu with mobile hamburger menu, scroll effects, and active page highlighting.",
+      "files": ["index.html", "about.html", "rooms.html", "dining.html", "gallery.html", "events.html", "contact.html", "script.js"]
+    },
+    {
+      "name": "Dining Information",
+      "description": "Multi-cuisine restaurant information with menu categories, operating hours, and dining features.",
+      "files": ["dining.html", "index.html"]
+    },
+    {
+      "name": "Event Booking",
+      "description": "Event inquiry form for weddings, corporate events, and social gatherings. Displays event hall capacities and services.",
+      "files": ["events.html", "script.js"]
+    },
+    {
+      "name": "Photo Gallery",
+      "description": "Filterable image gallery with lightbox functionality for viewing hotel rooms, dining areas, events, and exterior photos.",
+      "files": ["gallery.html", "script.js"]
+    },
+    {
+      "name": "Contact Form",
+      "description": "Contact form with validation for inquiries, bookings, and feedback. Includes FAQ accordion section.",
+      "files": ["contact.html", "script.js"]
+    },
+    {
+      "name": "Testimonials Slider",
+      "description": "Guest testimonials carousel displaying reviews and ratings.",
+      "files": ["index.html", "script.js"]
+    },
+    {
+      "name": "Responsive Design",
+      "description": "Mobile-first responsive design with CSS Grid and Flexbox layouts, optimized for all screen sizes.",
+      "files": ["styles.css", "index.html", "about.html", "rooms.html", "dining.html", "gallery.html", "events.html", "contact.html"]
+    },
+    {
+      "name": "WhatsApp Integration",
+      "description": "Floating WhatsApp button for quick communication and booking inquiries.",
+      "files": ["index.html", "about.html", "rooms.html", "dining.html", "gallery.html", "events.html", "contact.html"]
+    }
+  ]
+}

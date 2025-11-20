@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore Hotel Grand Tulsi through our photo gallery - View our rooms, dining areas, events, and facilities in Nanded.">
+    <title>Photo Gallery - Hotel Grand Tulsi | Visual Tour</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Merriweather:wght@300;400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Hotel Grand Tulsi</h1>
+                    <p class="logo-tagline">Nanded</p>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="dining.html">Dining</a></li>
+                        <li><a href="gallery.html" class="active">Gallery</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <a href="tel:+919112234800" class="phone-link">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 91122 34800</span>
+                    </a>
+                    <a href="index.html#booking" class="btn btn-primary">Book Now</a>
+                    <button class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero"
+        style="background-image: linear-gradient(rgba(26, 95, 95, 0.8), rgba(15, 63, 63, 0.7)), url('images/hotel_exterior_real.jpg');">
+        <div class="container">
+            <h1 class="page-title">Photo Gallery</h1>
+            <p class="page-subtitle">Explore Hotel Grand Tulsi Through Images</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Gallery</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Visual Tour</span>
+                <h2 class="section-title">Discover Our Hotel</h2>
+                <p class="section-subtitle">Browse through our collection of images showcasing our 28 rooms, dining facilities, event spaces, and more</p>
+            </div>
+
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All Photos</button>
+                <button class="filter-btn" data-filter="rooms">Rooms</button>
+                <button class="filter-btn" data-filter="dining">Dining</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+                <button class="filter-btn" data-filter="exterior">Exterior</button>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Rooms Gallery -->
+                <div class="gallery-item" data-category="rooms">
+                    <img src="images/deluxe_room_luxury_1763650305924.png" alt="Deluxe Room">
+                    <div class="gallery-overlay">
+                        <h4>Deluxe Room</h4>
+                        <p>Spacious and comfortable accommodation</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="rooms">
+                    <img src="images/suite_luxury_living_1763650969977.png" alt="Executive Suite">
+                    <div class="gallery-overlay">
+                        <h4>Executive Suite</h4>
+                        <p>Luxury suite with living area</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="rooms">
+                    <img src="images/bathroom_luxury_modern_1763651314405.png" alt="Modern Bathroom">
+                    <div class="gallery-overlay">
+                        <h4>Modern Bathroom</h4>
+                        <p>Premium bathroom facilities</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="rooms">
+                    <img src="images/hotel_corridor_hallway_1763651269550.png" alt="Hotel Corridor">
+                    <div class="gallery-overlay">
+                        <h4>Hotel Corridor</h4>
+                        <p>Well-lit and spacious hallways</p>
+                    </div>
+                </div>
+
+                <!-- Dining Gallery -->
+                <div class="gallery-item" data-category="dining">
+                    <img src="images/restaurant_dining_area_1763650185496.png" alt="Restaurant">
+                    <div class="gallery-overlay">
+                        <h4>Restaurant</h4>
+                        <p>Pure vegetarian dining experience</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="dining">
+                    <img src="images/food_platter_delicious_1763650862534.png" alt="Food Platter">
+                    <div class="gallery-overlay">
+                        <h4>Delicious Cuisine</h4>
+                        <p>Expertly prepared dishes</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="dining">
+                    <img src="images/breakfast_buffet_spread_1763651172964.png" alt="Breakfast Buffet">
+                    <div class="gallery-overlay">
+                        <h4>Breakfast Buffet</h4>
+                        <p>Start your day right</p>
+                    </div>
+                </div>
+
+                <!-- Events Gallery -->
+                <div class="gallery-item" data-category="events">
+                    <img src="images/banquet_hall_events_1763650757019.png" alt="Banquet Hall">
+                    <div class="gallery-overlay">
+                        <h4>Banquet Hall</h4>
+                        <p>Perfect for weddings and events</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <img src="images/conference_room_business_1763651059503.png" alt="Conference Room">
+                    <div class="gallery-overlay">
+                        <h4>Conference Room</h4>
+                        <p>Professional meeting facilities</p>
+                    </div>
+                </div>
+
+                <!-- Exterior Gallery -->
+                <div class="gallery-item" data-category="exterior">
+                    <img src="images/hotel_exterior_real.jpg" alt="Hotel Exterior Day">
+                    <div class="gallery-overlay">
+                        <h4>Hotel Exterior</h4>
+                        <p>Grand entrance and facade</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="exterior">
+                    <img src="images/hotel_exterior_night.jpg" alt="Hotel Exterior Night">
+                    <div class="gallery-overlay">
+                        <h4>Hotel at Night</h4>
+                        <p>Beautiful evening illumination</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close">&times;</span>
+            <img id="lightbox-img" src="" alt="">
+            <button class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- Hotel Statistics -->
+    <section class="section" style="background-color: var(--bg-light);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Hotel Overview</span>
+                <h2 class="section-title">Hotel Grand Tulsi at a Glance</h2>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; margin-top: 40px;">
+                <div style="text-align: center; padding: 30px; background: var(--bg-white); border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+                    <div style="font-size: 3rem; color: var(--primary-color); margin-bottom: 15px;">28</div>
+                    <h4 style="color: var(--text-dark); margin-bottom: 10px;">Total Rooms</h4>
+                    <p style="color: var(--text-light); font-size: 0.9rem;">12 Standard, 12 Deluxe, 4 Suites</p>
+                </div>
+                <div style="text-align: center; padding: 30px; background: var(--bg-white); border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+                    <div style="font-size: 3rem; color: var(--primary-color); margin-bottom: 15px;">2</div>
+                    <h4 style="color: var(--text-dark); margin-bottom: 10px;">Event Halls</h4>
+                    <p style="color: var(--text-light); font-size: 0.9rem;">Banquet (150) & Conference (50)</p>
+                </div>
+                <div style="text-align: center; padding: 30px; background: var(--bg-white); border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+                    <div style="font-size: 3rem; color: var(--primary-color); margin-bottom: 15px;">1</div>
+                    <h4 style="color: var(--text-dark); margin-bottom: 10px;">Restaurant</h4>
+                    <p style="color: var(--text-light); font-size: 0.9rem;">Pure Vegetarian, 60+ seating</p>
+                </div>
+                <div style="text-align: center; padding: 30px; background: var(--bg-white); border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+                    <div style="font-size: 3rem; color: var(--primary-color); margin-bottom: 15px;">24/7</div>
+                    <h4 style="color: var(--text-dark); margin-bottom: 10px;">Service</h4>
+                    <p style="color: var(--text-light); font-size: 0.9rem;">Reception & Room Service</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Experience It Yourself</h2>
+                <p>Book your stay and experience the comfort and luxury firsthand. Choose from our 28 well-appointed rooms starting from ₹1,800 per night.</p>
+                <div class="cta-buttons">
+                    <a href="index.html#booking" class="btn btn-primary btn-lg">Book Your Stay</a>
+                    <a href="contact.html" class="btn btn-secondary btn-lg">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Hotel Grand Tulsi</h3>
+                    <p>Your comfort is our priority. Experience the finest hospitality in Nanded.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/hotelgrandtulsi" target="_blank"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/hotelgrandtulsi" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@hotelgrandtulsi" target="_blank"><i
+                                class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/919112234800" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="dining.html">Dining</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="events.html">Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 19 Tilak Nagar, Anand Nagar<br>Nanded, Maharashtra
+                            431605</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+919112234800">+91 91122 34800</a></li>
+                        <li><i class="fas fa-envelope"></i> <a
+                                href="mailto:info@hotelgrandtulsi.com">info@hotelgrandtulsi.com</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Hours</h4>
+                    <ul>
+                        <li>Check-in: 12:00 PM</li>
+                        <li>Check-out: 11:00 AM</li>
+                        <li>Reception: 24/7</li>
+                        <li>Restaurant: 7:00 AM - 11:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2025</span> Hotel Grand Tulsi. All rights reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> for exceptional hospitality</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/919112234800?text=Hello, I would like to inquire about room availability"
+        class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+    <script>
+        // Gallery Filter
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                button.classList.add('active');
+
+                const filter = button.getAttribute('data-filter');
+
+                galleryItems.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.classList.remove('hide');
+                    } else {
+                        item.classList.add('hide');
+                    }
+                });
+            });
+        });
+
+        // Enhanced Lightbox
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxCaption = document.getElementById('lightbox-caption');
+        const closeBtn = document.querySelector('.lightbox-close');
+        const prevBtn = document.querySelector('.lightbox-prev');
+        const nextBtn = document.querySelector('.lightbox-next');
+
+        let currentIndex = 0;
+        let visibleItems = [];
+
+        function updateVisibleItems() {
+            visibleItems = Array.from(galleryItems).filter(item => !item.classList.contains('hide'));
+        }
+
+        function showLightbox(index) {
+            updateVisibleItems();
+            currentIndex = index;
+            const item = visibleItems[index];
+            const img = item.querySelector('img');
+            const overlay = item.querySelector('.gallery-overlay');
+
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt;
+            lightboxCaption.textContent = overlay.querySelector('h4').textContent;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function showNext() {
+            currentIndex = (currentIndex + 1) % visibleItems.length;
+            showLightbox(currentIndex);
+        }
+
+        function showPrev() {
+            currentIndex = (currentIndex - 1 + visibleItems.length) % visibleItems.length;
+            showLightbox(currentIndex);
+        }
+
+        galleryItems.forEach((item, index) => {
+            item.addEventListener('click', () => {
+                updateVisibleItems();
+                const visibleIndex = visibleItems.indexOf(item);
+                showLightbox(visibleIndex);
+            });
+        });
+
+        closeBtn.addEventListener('click', closeLightbox);
+        nextBtn.addEventListener('click', showNext);
+        prevBtn.addEventListener('click', showPrev);
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) {
+                closeLightbox();
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (!lightbox.classList.contains('active')) return;
+
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') showNext();
+            if (e.key === 'ArrowLeft') showPrev();
+        });
+    </script>
+
+    <style>
+        .gallery-filters {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 50px;
+        }
+
+        .filter-btn {
+            padding: 12px 30px;
+            background-color: var(--bg-white);
+            border: 2px solid var(--primary-color);
+            color: var(--primary-color);
+            font-family: var(--font-heading);
+            font-weight: 500;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background-color: var(--primary-color);
+            color: var(--bg-white);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(26, 95, 95, 0.3);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .gallery-item.hide {
+            display: none;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: var(--transition-slow);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+            color: var(--bg-white);
+            padding: 30px 20px 20px;
+            transform: translateY(100%);
+            transition: var(--transition-smooth);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        .gallery-overlay h4 {
+            margin-bottom: 5px;
+            color: var(--bg-white);
+        }
+
+        .gallery-overlay p {
+            margin: 0;
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.95);
+            z-index: 10000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 90%;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: -50px;
+            right: 0;
+            font-size: 3rem;
+            color: var(--bg-white);
+            cursor: pointer;
+            z-index: 10001;
+            transition: var(--transition-smooth);
+        }
+
+        .lightbox-close:hover {
+            color: var(--accent-color);
+        }
+
+        #lightbox-img {
+            max-width: 90vw;
+            max-height: 80vh;
+            border-radius: 10px;
+        }
+
+        .lightbox-caption {
+            text-align: center;
+            color: var(--bg-white);
+            padding: 20px;
+            font-size: 1.1rem;
+        }
+
+        .lightbox-prev,
+        .lightbox-next {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(255, 255, 255, 0.2);
+            color: var(--bg-white);
+            border: none;
+            font-size: 2rem;
+            padding: 20px 15px;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .lightbox-prev:hover,
+        .lightbox-next:hover {
+            background-color: rgba(255, 255, 255, 0.3);
+        }
+
+        .lightbox-prev {
+            left: -60px;
+        }
+
+        .lightbox-next {
+            right: -60px;
+        }
+
+        @media (max-width: 768px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .filter-btn {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+
+            .lightbox-prev {
+                left: 10px;
+            }
+
+            .lightbox-next {
+                right: 10px;
+            }
+        }
+    </style>
+</body>
+
+</html>

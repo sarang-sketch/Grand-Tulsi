@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact Hotel Grand Tulsi - Get in touch for reservations, inquiries, or visit us in Nanded. Phone, email, location, and contact form.">
+    <title>Contact Us - Hotel Grand Tulsi | Nanded</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Merriweather:wght@300;400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .contact-boxes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .contact-box {
+            text-align: center;
+            padding: 40px 30px;
+            background-color: var(--bg-white);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: var(--transition-smooth);
+        }
+
+        .contact-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .contact-icon {
+            width: 70px;
+            height: 70px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .contact-icon i {
+            font-size: 1.8rem;
+            color: var(--bg-white);
+        }
+
+        .contact-box h3 {
+            margin-bottom: 10px;
+            color: var(--text-dark);
+        }
+
+        .contact-box p {
+            color: var(--text-light);
+            margin-bottom: 10px;
+        }
+
+        .contact-link {
+            display: block;
+            color: var(--primary-color);
+            font-family: var(--font-heading);
+            font-weight: 500;
+            margin-top: 10px;
+        }
+
+        .btn-sm {
+            padding: 8px 20px;
+            font-size: 0.85rem;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        .contact-form-wrapper {
+            background-color: var(--bg-white);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-form textarea {
+            padding: 12px 15px;
+            border: 2px solid var(--border-color);
+            border-radius: 10px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            transition: var(--transition-smooth);
+            resize: vertical;
+            width: 100%;
+        }
+
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(26, 95, 95, 0.1);
+        }
+
+        .form-note {
+            text-align: center;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            margin-top: 15px;
+        }
+
+        .map-wrapper h3 {
+            color: var(--text-dark);
+            margin-bottom: 20px;
+        }
+
+        .directions-note {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+            padding: 20px;
+            background-color: var(--bg-white);
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .directions-note i {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin-top: 3px;
+        }
+
+        .directions-note p {
+            color: var(--text-light);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background-color: var(--bg-white);
+            border-radius: 15px;
+            margin-bottom: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 25px 30px;
+            background-color: transparent;
+            border: none;
+            text-align: left;
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: var(--text-dark);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition-smooth);
+        }
+
+        .faq-question:hover {
+            color: var(--primary-color);
+        }
+
+        .faq-question i {
+            color: var(--primary-color);
+            transition: var(--transition-smooth);
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+
+        .faq-answer p {
+            padding: 0 30px 25px;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        @media (max-width: 968px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form-wrapper {
+                padding: 30px 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .page-title {
+                font-size: 2rem;
+            }
+
+            .contact-boxes {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Hotel Grand Tulsi</h1>
+                    <p class="logo-tagline">Nanded</p>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="dining.html">Dining</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html" class="active">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <a href="tel:+919822080280" class="phone-link">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 98220 80280</span>
+                    </a>
+                    <a href="index.html#booking" class="btn btn-primary">Book Now</a>
+                    <button class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero"
+        style="background-image: linear-gradient(rgba(26, 95, 95, 0.8), rgba(15, 63, 63, 0.7)), url('images/hotel_exterior_real.jpg');">
+        <div class="container">
+            <h1 class="page-title">Contact Us</h1>
+            <p class="page-subtitle">We're here to help you</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Contact</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Boxes -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-boxes">
+                <div class="contact-box">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Address</h3>
+                    <p>19 Tilak Nagar, Anand Nagar<br>Nanded, Nanded-Waghala<br>Maharashtra 431605, India</p>
+                    <a href="https://maps.app.goo.gl/uoKsh4CCfVD4ZyNN8" target="_blank" class="contact-link">Get
+                        Directions <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="contact-box">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Phone</h3>
+                    <p>For reservations and inquiries</p>
+                    <a href="tel:+919822080280" class="contact-link">+91 98220 80280</a>
+                </div>
+
+                <div class="contact-box">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>Send us a message</p>
+                    <a href="mailto:info@hotelgrandtulsi.com" class="contact-link">info@hotelgrandtulsi.com</a>
+                </div>
+
+                <div class="contact-box">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Quick response</p>
+                    <a href="https://wa.me/919822080280" target="_blank" class="contact-link">Chat with us</a>
+                </div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-form-wrapper">
+                    <div class="section-header" style="text-align: left; margin-bottom: 30px;">
+                        <span class="section-label">Send Message</span>
+                        <h2 class="section-title">Get In Touch</h2>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">
+                                    <i class="fas fa-user"></i>
+                                    Full Name
+                                </label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">
+                                    <i class="fas fa-envelope"></i>
+                                    Email Address
+                                </label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">
+                                    <i class="fas fa-phone"></i>
+                                    Phone Number
+                                </label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">
+                                    <i class="fas fa-tag"></i>
+                                    Subject
+                                </label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select Subject</option>
+                                    <option value="booking">Room Booking</option>
+                                    <option value="inquiry">General Inquiry</option>
+                                    <option value="event">Event Booking</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">
+                                <i class="fas fa-comment"></i>
+                                Message
+                            </label>
+                            <textarea id="message" name="message" rows="5" required
+                                placeholder="Tell us how we can help you..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg btn-full">Send Message</button>
+                    </form>
+                    <p class="form-note">We'll respond to your message within 24 hours.</p>
+                </div>
+
+                <div class="map-wrapper">
+                    <h3>Find Us on Map</h3>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768.4666237373826!2d77.3131097!3d19.174806300000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd1d729c86e3b05%3A0xd26abebe8e68efee!2sHotel%20Grand%20Tulsi!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
+                        width="100%" height="400" style="border:0; border-radius: 15px;" allowfullscreen=""
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    <div class="directions-note">
+                        <i class="fas fa-info-circle"></i>
+                        <p><strong>Directions:</strong> Hotel Grand Tulsi is located at 19 Tilak Nagar, Anand Nagar,
+                            Nanded. Easily accessible from Nanded Railway Station (2 km) and Nanded Airport (6.5 km).
+                            <a href="https://maps.app.goo.gl/uoKsh4CCfVD4ZyNN8" target="_blank"
+                                style="color: var(--primary-color); font-weight: 500;">Open in Google Maps</a> for
+                            turn-by-turn directions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hotel Information -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Hotel Information</span>
+                <h2 class="section-title">Hotel Grand Tulsi Overview</h2>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 40px;">
+                <div style="padding: 30px; background: var(--bg-light); border-radius: 15px;">
+                    <h4 style="color: var(--text-dark); margin-bottom: 15px;"><i class="fas fa-bed" style="color: var(--primary-color); margin-right: 10px;"></i>Room Information</h4>
+                    <ul style="list-style: none; padding: 0; color: var(--text-light); line-height: 2;">
+                        <li><strong>Total Rooms:</strong> 28</li>
+                        <li><strong>Standard Rooms:</strong> 12 (₹1,800/night)</li>
+                        <li><strong>Deluxe Rooms:</strong> 12 (₹2,500/night)</li>
+                        <li><strong>Executive Suites:</strong> 4 (₹4,500/night)</li>
+                    </ul>
+                </div>
+                <div style="padding: 30px; background: var(--bg-light); border-radius: 15px;">
+                    <h4 style="color: var(--text-dark); margin-bottom: 15px;"><i class="fas fa-utensils" style="color: var(--primary-color); margin-right: 10px;"></i>Dining & Facilities</h4>
+                    <ul style="list-style: none; padding: 0; color: var(--text-light); line-height: 2;">
+                        <li><strong>Restaurant:</strong> Pure Vegetarian (60+ seats)</li>
+                        <li><strong>Bar:</strong> Premium beverages</li>
+                        <li><strong>Room Service:</strong> 24/7 available</li>
+                        <li><strong>Parking:</strong> Free secure parking</li>
+                    </ul>
+                </div>
+                <div style="padding: 30px; background: var(--bg-light); border-radius: 15px;">
+                    <h4 style="color: var(--text-dark); margin-bottom: 15px;"><i class="fas fa-calendar-alt" style="color: var(--primary-color); margin-right: 10px;"></i>Event Facilities</h4>
+                    <ul style="list-style: none; padding: 0; color: var(--text-light); line-height: 2;">
+                        <li><strong>Grand Banquet Hall:</strong> 150 guests</li>
+                        <li><strong>Conference Room:</strong> 50 guests</li>
+                        <li><strong>Event Services:</strong> Full coordination</li>
+                        <li><strong>Guest Rooms:</strong> Special rates available</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" style="background-color: var(--bg-light);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">FAQ</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Quick answers to common questions</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What are your check-in and check-out times?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Check-in time is 12:00 PM and check-out time is 11:00 AM. Early check-in and late check-out
+                            may be available upon request, subject to room availability.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Do you provide airport/railway station pickup?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we can arrange airport and railway station pickup services for our guests. Please contact
+                            us in advance to arrange transportation. Charges may apply.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Is parking available?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we provide free secure parking for all our guests. The parking area is monitored 24/7 for
+                            your safety.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Do you have Wi-Fi?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we provide free high-speed Wi-Fi throughout the hotel, including all rooms and common
+                            areas.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What payment methods do you accept?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We accept cash, all major credit/debit cards, and UPI payments. Advance payment may be required
+                            for bookings during peak seasons.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Is the hotel pet-friendly?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Please contact us directly to discuss pet accommodation. We may be able to accommodate pets
+                            with prior arrangement and additional charges.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Do you have a restaurant?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we have a pure vegetarian restaurant serving delicious Indian, Continental, and Chinese
+                            vegetarian dishes. The restaurant is open from 7:00 AM to 11:00 PM daily.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How far is the hotel from Hazur Sahib Gurudwara?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Hotel Grand Tulsi is located approximately 3.5 km from Hazur Sahib Gurudwara. We can help
+                            arrange transportation for your visit.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Hotel Grand Tulsi</h3>
+                    <p>Your comfort is our priority. Experience the finest hospitality in Nanded.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/hotelgrandtulsi" target="_blank"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/hotelgrandtulsi" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@hotelgrandtulsi" target="_blank"><i
+                                class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/919822080280" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="dining.html">Dining</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="events.html">Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 19 Tilak Nagar, Anand Nagar<br>Nanded, Maharashtra
+                            431605</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+919822080280">+91 98220 80280</a></li>
+                        <li><i class="fas fa-envelope"></i> <a
+                                href="mailto:info@hotelgrandtulsi.com">info@hotelgrandtulsi.com</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Hours</h4>
+                    <ul>
+                        <li>Check-in: 12:00 PM</li>
+                        <li>Check-out: 11:00 AM</li>
+                        <li>Reception: 24/7</li>
+                        <li>Restaurant: 7:00 AM - 11:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2025</span> Hotel Grand Tulsi. All rights reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> for exceptional hospitality</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/919822080280?text=Hello, I would like to inquire about room availability"
+        class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const faqItem = button.parentElement;
+                const isActive = faqItem.classList.contains('active');
+
+                // Close all FAQs
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                });
+
+                // Open clicked FAQ if it wasn't active
+                if (!isActive) {
+                    faqItem.classList.add('active');
+                }
+            });
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>

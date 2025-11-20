@@ -1,0 +1,20 @@
+{
+  "name": "hotel-grand-tulsi",
+  "version": "1.0.0",
+  "description": "Hotel Grand Tulsi - Modern hotel website with booking system",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": [
+    "hotel",
+    "booking",
+    "nanded",
+    "hospitality",
+    "website"
+  ],
+  "author": "Hotel Grand Tulsi",
+  "license": "MIT",
+  "homepage": "https://github.com/YOUR_USERNAME/hotel-grand-tulsi#readme"
+}

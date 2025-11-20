@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Hotel Grand Tulsi, Nanded. Comfortable rooms, multi-cuisine restaurant, event facilities. Book online or call for reservations.">
+    <meta property="og:title" content="Hotel Grand Tulsi — Comfortable Hotel in Nanded | Book Rooms">
+    <meta property="og:description"
+        content="Hotel Grand Tulsi, Nanded. Comfortable rooms, multi-cuisine restaurant, event facilities.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/hotel_exterior_real.jpg">
+    <title>Hotel Grand Tulsi — Comfortable Hotel in Nanded | Book Rooms</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Hotel",
+        "name": "Hotel Grand Tulsi",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "19 Tilak Nagar, Anand Nagar",
+            "addressLocality": "Nanded",
+            "addressRegion": "Maharashtra",
+            "postalCode": "431605",
+            "addressCountry": "IN"
+        },
+        "telephone": "+91-9112234800",
+        "url": "https://hotelgrandtulsi.com",
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "19.1748063",
+            "longitude": "77.3131097"
+        },
+        "priceRange": "₹₹",
+        "image": "images/hotel_exterior_real.jpg",
+        "amenityFeature": [
+            {"@type": "LocationFeatureSpecification", "name": "Restaurant"},
+            {"@type": "LocationFeatureSpecification", "name": "Free WiFi"},
+            {"@type": "LocationFeatureSpecification", "name": "Free Parking"},
+            {"@type": "LocationFeatureSpecification", "name": "24-hour Reception"},
+            {"@type": "LocationFeatureSpecification", "name": "Banquet Facilities"}
+        ]
+    }
+    </script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Hotel Grand Tulsi</h1>
+                    <p class="logo-tagline">Nanded</p>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="dining.html">Dining</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <a href="tel:+919112234800" class="phone-link">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 91122 34800</span>
+                    </a>
+                    <a href="#booking" class="btn btn-primary">Book Now</a>
+                    <button class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('images/hotel_exterior_real.jpg')"></div>
+            <div class="hero-slide" style="background-image: url('images/hotel_exterior_night.jpg')"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title fade-in">Grand Tulsi</h1>
+                <p class="hero-subtitle fade-in-delay">An Elegant Retreat in the Heart of Nanded</p>
+                <div class="hero-tagline fade-in-delay">
+                    <span>Where timeless elegance meets modern comfort</span>
+                </div>
+                <div class="hero-buttons fade-in-delay-2">
+                    <a href="#booking" class="btn btn-primary btn-lg pulse">Book Your Stay</a>
+                    <a href="rooms.html" class="btn btn-secondary btn-lg hover-lift">View Rooms</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Quick Facts -->
+    <section class="quick-facts">
+        <div class="container">
+            <div class="facts-grid">
+                <div class="fact-item hover-lift">
+                    <i class="fas fa-bed"></i>
+                    <h3>28 Comfortable Rooms</h3>
+                    <p>Modern amenities across all room types</p>
+                </div>
+                <div class="fact-item hover-lift">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Pure Vegetarian Restaurant</h3>
+                    <p>Delicious vegetarian cuisine</p>
+                </div>
+                <div class="fact-item hover-lift">
+                    <i class="fas fa-wifi"></i>
+                    <h3>Free Wi-Fi</h3>
+                    <p>High-speed internet</p>
+                </div>
+                <div class="fact-item hover-lift">
+                    <i class="fas fa-parking"></i>
+                    <h3>Free Parking</h3>
+                    <p>Secure parking</p>
+                </div>
+                <div class="fact-item hover-lift">
+                    <i class="fas fa-concierge-bell"></i>
+                    <h3>24/7 Service</h3>
+                    <p>Round the clock</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">About Us</span>
+                <h2 class="section-title">Your Home Away From Home</h2>
+                <p class="section-subtitle">Experience exceptional hospitality in the heart of Nanded</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hotel Grand Tulsi has been serving travelers in Nanded with warmth and exceptional hospitality.
+                        Located in the heart of the city, we have become a preferred choice for both business and
+                        leisure
+                        travelers visiting this historic city.</p>
+
+                    <p>Our hotel combines modern comfort with traditional warmth, offering guests a perfect blend of
+                        contemporary amenities and personalized service. With <strong>28 well-appointed rooms</strong>
+                        across three categories - Standard, Deluxe, and Executive Suites - we cater to every traveler's
+                        needs and budget.</p>
+
+                    <p>Whether you're visiting for pilgrimage to the sacred Hazur Sahib Gurudwara, attending business
+                        meetings, or exploring the rich cultural heritage of Nanded, Hotel Grand Tulsi ensures a
+                        memorable stay. Our prime location at 19 Tilak Nagar, Anand Nagar makes us easily accessible
+                        from Nanded Railway Station (2 km) and Nanded Airport (6.5 km).</p>
+
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Prime Location</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Modern Amenities</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>24/7 Service</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Free Parking</span>
+                        </div>
+                    </div>
+
+                    <a href="about.html" class="btn btn-outline hover-lift">Learn More</a>
+                </div>
+                <div class="about-image">
+                    <img src="images/hotel_corridor_hallway_1763651269550.png" alt="Hotel Grand Tulsi Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Rooms -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Rooms</span>
+                <h2 class="section-title">Comfortable Accommodations</h2>
+                <p class="section-subtitle">Choose from our range of 28 well-appointed rooms across three categories.
+                    All rooms feature modern amenities, air conditioning, free Wi-Fi, and 24/7 room service for your
+                    comfort and convenience.</p>
+            </div>
+            <div class="rooms-grid">
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="images/deluxe_room_luxury_1763650305924.png" alt="Deluxe Room">
+                        <div class="room-badge">Popular</div>
+                    </div>
+                    <div class="room-details">
+                        <h3>Deluxe Room</h3>
+                        <p>Spacious and comfortable room with modern amenities</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                            <span><i class="fas fa-wifi"></i> Free Wi-Fi</span>
+                            <span><i class="fas fa-wind"></i> AC</span>
+                        </div>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price-label">Starting from</span>
+                                <span class="price">₹2,500<span class="price-period">/night</span></span>
+                            </div>
+                            <div class="room-availability"
+                                style="font-size: 0.85rem; color: var(--text-light); margin-top: 8px;">
+                                <i class="fas fa-check-circle" style="color: #27ae60;"></i> 12 Rooms Available
+                            </div>
+                            <a href="rooms.html" class="btn btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="images/suite_luxury_living_1763650969977.png" alt="Executive Suite">
+                        <div class="room-badge">Premium</div>
+                    </div>
+                    <div class="room-details">
+                        <h3>Executive Suite</h3>
+                        <p>Luxurious suite with separate living area</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                            <span><i class="fas fa-couch"></i> Living Area</span>
+                            <span><i class="fas fa-bath"></i> Premium Bath</span>
+                        </div>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price-label">Starting from</span>
+                                <span class="price">₹4,500<span class="price-period">/night</span></span>
+                            </div>
+                            <div class="room-availability"
+                                style="font-size: 0.85rem; color: var(--text-light); margin-top: 8px;">
+                                <i class="fas fa-check-circle" style="color: #27ae60;"></i> 4 Rooms Available
+                            </div>
+                            <a href="rooms.html" class="btn btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="images/bathroom_luxury_modern_1763651314405.png" alt="Standard Room">
+                    </div>
+                    <div class="room-details">
+                        <h3>Standard Room</h3>
+                        <p>Comfortable room with essential amenities</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> Double Bed</span>
+                            <span><i class="fas fa-wifi"></i> Free Wi-Fi</span>
+                            <span><i class="fas fa-tv"></i> LED TV</span>
+                        </div>
+                        <div class="room-footer">
+                            <div class="room-price">
+                                <span class="price-label">Starting from</span>
+                                <span class="price">₹1,800<span class="price-period">/night</span></span>
+                            </div>
+                            <div class="room-availability"
+                                style="font-size: 0.85rem; color: var(--text-light); margin-top: 8px;">
+                                <i class="fas fa-check-circle" style="color: #27ae60;"></i> 12 Rooms Available
+                            </div>
+                            <a href="rooms.html" class="btn btn-primary">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Showcase -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Culinary Excellence</span>
+                <h2 class="section-title">Savor Authentic Flavors</h2>
+                <p class="section-subtitle">Experience the finest culinary traditions with our expertly crafted dishes.
+                    Our multi-cuisine restaurant serves Indian, Continental, and Chinese cuisine from 7 AM to 11 PM
+                    daily, with 24/7 room service available for all 28 rooms.</p>
+            </div>
+            <div class="food-showcase">
+                <div class="food-item">
+                    <div class="food-image">
+                        <img src="images/veg_dum_biryani.png" alt="Vegetable Dum Biryani">
+                    </div>
+                    <div class="food-info">
+                        <h4>Vegetable Dum Biryani</h4>
+                        <p>Aromatic basmati rice with mixed vegetables and traditional spices</p>
+                    </div>
+                </div>
+                <div class="food-item">
+                    <div class="food-image">
+                        <img src="images/paneer_tikka_masala.png" alt="Paneer Tikka Masala">
+                    </div>
+                    <div class="food-info">
+                        <h4>Paneer Tikka Masala</h4>
+                        <p>Creamy tomato-based curry with tender paneer cubes</p>
+                    </div>
+                </div>
+                <div class="food-item">
+                    <div class="food-image">
+                        <img src="images/food_indian_thali.png" alt="Vegetarian Thali">
+                    </div>
+                    <div class="food-info">
+                        <h4>Vegetarian Thali</h4>
+                        <p>Complete meal with variety of vegetarian curries, rice, and bread</p>
+                    </div>
+                </div>
+                <div class="food-item">
+                    <div class="food-image">
+                        <img src="images/food_paneer_tikka.png" alt="Paneer Tikka">
+                    </div>
+                    <div class="food-info">
+                        <h4>Paneer Tikka</h4>
+                        <p>Grilled cottage cheese marinated in aromatic spices</p>
+                    </div>
+                </div>
+            </div>
+            <div class="food-cta">
+                <a href="dining.html" class="btn btn-primary btn-lg">Explore Our Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Why Choose Us</span>
+                <h2 class="section-title">Experience the Difference</h2>
+                <p class="section-subtitle">What makes Hotel Grand Tulsi special</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-item">
+                    <div class="why-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Prime Location</h3>
+                    <p>Strategically located in the heart of Nanded, close to major attractions and business centers.
+                        Just 2 km from railway station, 6.5 km from airport, and 3.5 km from Hazur Sahib Gurudwara.
+                    </p>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Exceptional Service</h3>
+                    <p>Our dedicated staff ensures personalized attention and memorable experiences for every guest.
+                        With 28 rooms, we maintain high service standards and ensure every guest feels valued.</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Pure Vegetarian Dining</h3>
+                    <p>Savor delicious vegetarian dishes prepared by our expert chefs using fresh ingredients. Our
+                        restaurant serves Indian, Continental, and Chinese vegetarian cuisine from 7 AM to 11 PM daily.</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <h3>28 Comfortable Rooms</h3>
+                    <p>Choose from Standard (₹1,800), Deluxe (₹2,500), or Executive Suites (₹4,500). All rooms feature
+                        modern amenities, AC, free Wi-Fi, and 24/7 room service.</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Event Facilities</h3>
+                    <p>Host weddings, conferences, and celebrations in our elegant banquet halls. Grand Banquet Hall
+                        accommodates 150 guests, Conference Room seats 50 guests.</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Safety & Security</h3>
+                    <p>24/7 security, CCTV surveillance, secure parking, and well-maintained premises ensure your safety
+                        and peace of mind throughout your stay.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="section" id="booking">
+        <div class="container">
+            <div class="booking-card">
+                <div class="section-header">
+                    <span class="section-label">Book Your Stay</span>
+                    <h2 class="section-title">Check Availability</h2>
+                    <p class="section-subtitle">Find the perfect room for your stay</p>
+                </div>
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="checkin">
+                                <i class="fas fa-calendar-alt"></i>
+                                Check-in Date
+                            </label>
+                            <input type="date" id="checkin" name="checkin" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkout">
+                                <i class="fas fa-calendar-alt"></i>
+                                Check-out Date
+                            </label>
+                            <input type="date" id="checkout" name="checkout" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">
+                                <i class="fas fa-users"></i>
+                                Guests
+                            </label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Select Guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5+">5+ Guests</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="roomType">
+                                <i class="fas fa-bed"></i>
+                                Room Type
+                            </label>
+                            <select id="roomType" name="roomType" required>
+                                <option value="">Select Room</option>
+                                <option value="standard">Standard Room</option>
+                                <option value="deluxe">Deluxe Room</option>
+                                <option value="suite">Executive Suite</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg btn-full">Check Availability</button>
+                </form>
+                <p class="booking-note">
+                    For immediate booking assistance, call us at
+                    <a href="tel:+919112234800">+91 91122 34800</a> or
+                    <a href="https://wa.me/919112234800">WhatsApp us</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Guest Reviews</span>
+                <h2 class="section-title">What Our Guests Say</h2>
+                <p class="section-subtitle">Real experiences from our valued guests</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Excellent service and comfortable rooms. The staff was very helpful and
+                        the location is perfect for visiting Hazur Sahib. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <strong>Rajesh Kumar</strong>
+                        <span>Business Traveler</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Great hospitality and delicious food. The rooms are clean and
+                        well-maintained. Perfect for family stays in Nanded."</p>
+                    <div class="testimonial-author">
+                        <strong>Priya Sharma</strong>
+                        <span>Family Guest</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Professional service and modern amenities. The restaurant serves
+                        excellent food. Will definitely stay here again."</p>
+                    <div class="testimonial-author">
+                        <strong>Amit Patel</strong>
+                        <span>Regular Guest</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-controls">
+                    <button class="testimonial-prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="testimonial-next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Hotel Grand Tulsi</h3>
+                    <p>Your comfort is our priority. Experience the finest hospitality in Nanded.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/hotelgrandtulsi" target="_blank"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/hotelgrandtulsi" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@hotelgrandtulsi" target="_blank"><i
+                                class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/919112234800" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="dining.html">Dining</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="events.html">Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 19 Tilak Nagar, Anand Nagar<br>Nanded, Maharashtra
+                            431605</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+919112234800">+91 91122 34800</a></li>
+                        <li><i class="fas fa-envelope"></i> <a
+                                href="mailto:info@hotelgrandtulsi.com">info@hotelgrandtulsi.com</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Hours</h4>
+                    <ul>
+                        <li>Check-in: 12:00 PM</li>
+                        <li>Check-out: 11:00 AM</li>
+                        <li>Reception: 24/7</li>
+                        <li>Restaurant: 7:00 AM - 11:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span class="current-year">2025</span> Hotel Grand Tulsi. All rights reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> for exceptional hospitality</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/919112234800?text=Hello, I would like to inquire about room availability"
+        class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
